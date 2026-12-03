@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Rodrigo Rodriguez — guitar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1a5c"/>
+      <stop offset="0.55" stop-color="#0b3ea8"/>
+      <stop offset="1" stop-color="#2f8fe7"/>
+    </linearGradient>
+  </defs>
+  <rect width="24" height="24" rx="5" fill="url(#bg)"/>
+  <g stroke="#67e8f9" stroke-width="0.3" opacity="0.22">
+    <path d="M3 0v24M9 0v24M15 0v24M21 0v24M0 3h24M0 9h24M0 15h24M0 21h24"/>
+  </g>
+  <g fill="#eef6ff" stroke="#0a2a6b" stroke-width="0.85" stroke-linejoin="round">
+    <path d="M10.2 1.9h3.6l.55 1v1.8h-4.7V2.9z"/>
+    <path d="M11 4.4h2v8.3h-2z"/>
+    <path d="M12 12.3c-2.25 0-4.15.8-4.55 2.25-.3 1.1 1 1.55 1.35 2.45.35.95-2.05 1.3-2.05 2.65 0 1.5 2.05 2.25 5.25 2.25s5.25-.75 5.25-2.25c0-1.35-2.4-1.7-2.05-2.65.35-.9 1.65-1.35 1.35-2.45-.4-1.45-2.3-2.25-4.55-2.25z"/>
+  </g>
+  <circle cx="12" cy="18.1" r="1.5" fill="#0a1f5c"/>
+  <circle cx="12" cy="18.1" r="1.5" fill="none" stroke="#67e8f9" stroke-width="0.4"/>
+</svg>

@@ -286,6 +286,8 @@
 (function(){
   var SUPPORTED={en:1,pt:1,es:1,fr:1,de:1,ja:1,'zh-cn':1},DEF='en',lang=DEF,_t=null;
   function detect(){
+    var forced=document.documentElement.getAttribute('data-page-lang');
+    if(forced&&forced in SUPPORTED) return forced;
     var m=location.pathname.match(/^\/(pt|es|fr|de|ja|zh-cn)(\/|$)/);
     if(m) return m[1];
     try{var c=document.cookie.match(/gb_lang=([^;]+)/);if(c&&c[1] in SUPPORTED) return c[1];}catch(e){}

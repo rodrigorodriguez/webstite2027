@@ -37,7 +37,6 @@
     { t: "Biografia", k: "biografia biography historia vida music biography", u: "/biografia", cat: "page" },
     { t: "Media", k: "media photos videos", u: "/photo-video", cat: "page" },
     { t: "Press", k: "press interviews clippings", u: "/press", cat: "page" },
-    { t: "Agency Brasil: Criativo.13", k: "interview agency brasil criativo toc-os stalking pragmatismo general bots canto singing", u: "/press/agency-brasil-criativo-13", cat: "page" },
     { t: "Software", k: "software general bots pragmatismo rust llm code architect", u: "/software", cat: "page" },
     { t: "Contact", k: "contact booking email", u: "/contact", cat: "page" }
   ];

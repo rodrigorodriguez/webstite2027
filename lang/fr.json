@@ -145,8 +145,6 @@
   "press.cap-absoluterio": "Absolute Rio · août 2023",
   "press.cap-voss": "Portal Voss · 2023",
   "press.cap-cidadedamidia": "Cidade da Mídia · sep 2022",
-  "home.press-title": "Dans la presse",
-  "home.press-sub": "Couverture récente d'Absolute Rio, Portal Voss et Cidade da Mídia.",
   "home.all-press": "Toute la couverture presse",
   "press.1-title": "Interview Rádio Cidade",
   "press.1-date": "2005",
@@ -477,6 +475,5 @@
   "press.8-desc": "Un long entretien en portugais sur le TOC-OS, le stalking acoustique, la programmation autodidacte, la naissance de Pragmatismo et General Bots — et l'art du chant.",
   "press.8-read": "Lire sur Agency Brasil →",
   "press.tag-interview": "Entretien",
-  "home.news-kicker": "Actualités",
-  "home.news-title": "Dernière actualité"
+  "home.news-title": "Actualités"
 }

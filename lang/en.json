@@ -156,8 +156,6 @@
   "press.cap-absoluterio": "Absolute Rio · Aug 2023",
   "press.cap-voss": "Portal Voss · 2023",
   "press.cap-cidadedamidia": "Cidade da Mídia · Sep 2022",
-  "home.press-title": "In the press",
-  "home.press-sub": "Recent coverage from Absolute Rio, Portal Voss and Cidade da Mídia.",
   "home.all-press": "All press coverage",
   "press.1-title": "Rádio Cidade Interview",
   "press.1-date": "2005",
@@ -477,6 +475,5 @@
   "press.8-desc": "A long interview in Portuguese about SO-OCD, acoustic stalking, self-taught programming, the birth of Pragmatismo and General Bots — and the craft of singing.",
   "press.8-read": "Read on Agency Brasil →",
   "press.tag-interview": "Interview",
-  "home.news-kicker": "News",
-  "home.news-title": "Latest news"
+  "home.news-title": "News"
 }
